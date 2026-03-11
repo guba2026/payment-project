@@ -1,0 +1,118 @@
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="1200" height="800" fill="#f8f9fa"/>
+  
+  <!-- 标题 -->
+  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#2c3e50">📊 支付业务项目计划甘特图</text>
+  <text x="600" y="65" text-anchor="middle" font-size="14" fill="#7f8c8d">Project Timeline - Payment Business</text>
+  
+  <!-- 图例 -->
+  <rect x="850" y="85" width="15" height="15" fill="#3498db"/>
+  <text x="870" y="97" font-size="12" fill="#2c3e50">个人支付业务</text>
+  <rect x="980" y="85" width="15" height="15" fill="#2ecc71"/>
+  <text x="1000" y="97" font-size="12" fill="#2c3e50">T05 垫资业务</text>
+  <rect x="850" y="110" width="15" height="15" fill="#f39c12"/>
+  <text x="870" y="122" font-size="12" fill="#2c3e50">浙商行 SDK</text>
+  <rect x="980" y="110" width="15" height="15" fill="#9b59b6"/>
+  <text x="1000" y="122" font-size="12" fill="#2c3e50">T0 垫资业务</text>
+  
+  <!-- 时间轴 (2025-01 到 2025-06) -->
+  <line x1="50" y1="140" x2="1150" y2="140" stroke="#bdc3c7" stroke-width="2"/>
+  
+  <!-- 月份标记 -->
+  <g font-size="11" fill="#7f8c8d">
+    <text x="100" y="135" text-anchor="middle">2025-01</text>
+    <text x="280" y="135" text-anchor="middle">2025-02</text>
+    <text x="460" y="135" text-anchor="middle">2025-03</text>
+    <text x="640" y="135" text-anchor="middle">2025-04</text>
+    <text x="820" y="135" text-anchor="middle">2025-05</text>
+    <text x="1000" y="135" text-anchor="middle">2025-06</text>
+  </g>
+  
+  <!-- 垂直网格线 -->
+  <line x1="190" y1="140" x2="190" y2="750" stroke="#ecf0f1" stroke-width="1"/>
+  <line x1="370" y1="140" x2="370" y2="750" stroke="#ecf0f1" stroke-width="1"/>
+  <line x1="550" y1="140" x2="550" y2="750" stroke="#ecf0f1" stroke-width="1"/>
+  <line x1="730" y1="140" x2="730" y2="750" stroke="#ecf0f1" stroke-width="1"/>
+  <line x1="910" y1="140" x2="910" y2="750" stroke="#ecf0f1" stroke-width="1"/>
+  <line x1="1090" y1="140" x2="1090" y2="750" stroke="#ecf0f1" stroke-width="1"/>
+  
+  <!-- 任务条 - 个人支付业务 -->
+  <!-- 银行信息梳理：1/20-1/28 -->
+  <rect x="120" y="160" width="50" height="25" rx="4" fill="#3498db"/>
+  <text x="145" y="177" text-anchor="middle" font-size="11" fill="white">银行信息梳理</text>
+  <text x="45" y="177" font-size="11" fill="#2c3e50">个人支付</text>
+  
+  <!-- 框架设计 + 研发：2/1-3/14 -->
+  <rect x="200" y="200" width="230" height="25" rx="4" fill="#3498db"/>
+  <text x="315" y="217" text-anchor="middle" font-size="11" fill="white">框架设计 + 研发 (3/14)</text>
+  <text x="45" y="217" font-size="11" fill="#2c3e50">个人支付</text>
+  
+  <!-- 7 家银行对接：3/15-3/31 -->
+  <rect x="440" y="240" width="100" height="25" rx="4" fill="#3498db"/>
+  <text x="490" y="257" text-anchor="middle" font-size="11" fill="white">7 家银行对接 (3/31)</text>
+  <text x="45" y="257" font-size="11" fill="#2c3e50">个人支付</text>
+  
+  <!-- 管理台 + 对账：4/1-4/30 -->
+  <rect x="560" y="280" width="160" height="25" rx="4" fill="#3498db"/>
+  <text x="640" y="297" text-anchor="middle" font-size="11" fill="white">管理台 + 对账 (4/30)</text>
+  <text x="45" y="297" font-size="11" fill="#2c3e50">个人支付</text>
+  
+  <!-- T05 垫资业务 -->
+  <!-- 10 家银行迁移：1/15-1/28 -->
+  <rect x="80" y="340" width="80" height="25" rx="4" fill="#2ecc71"/>
+  <text x="120" y="357" text-anchor="middle" font-size="11" fill="white">10 家银行迁移</text>
+  <text x="45" y="357" font-size="11" fill="#2c3e50">T05 垫资</text>
+  
+  <!-- 新增交通银行：3/1-3/7 -->
+  <rect x="380" y="380" width="45" height="25" rx="4" fill="#2ecc71"/>
+  <text x="402" y="397" text-anchor="middle" font-size="11" fill="white">交通银行 (3/7)</text>
+  <text x="45" y="397" font-size="11" fill="#2c3e50">T05 垫资</text>
+  
+  <!-- 浙商行 SDK -->
+  <!-- 二步转账方案：3/15-3/31 -->
+  <rect x="440" y="440" width="100" height="25" rx="4" fill="#f39c12"/>
+  <text x="490" y="457" text-anchor="middle" font-size="11" fill="white">二步转账 (3/31)</text>
+  <text x="45" y="457" font-size="11" fill="#2c3e50">浙商行 SDK</text>
+  
+  <!-- T0 垫资业务 -->
+  <!-- 框架建设：5/1-5/31 -->
+  <rect x="740" y="500" width="170" height="25" rx="4" fill="#9b59b6"/>
+  <text x="825" y="517" text-anchor="middle" font-size="11" fill="white">框架建设 (5 月底)</text>
+  <text x="45" y="517" font-size="11" fill="#2c3e50">T0 垫资</text>
+  
+  <!-- 垫资行对接：6/1-6/15 -->
+  <rect x="920" y="540" width="85" height="25" rx="4" fill="#9b59b6"/>
+  <text x="962" y="557" text-anchor="middle" font-size="11" fill="white">垫资行对接</text>
+  <text x="45" y="557" font-size="11" fill="#2c3e50">T0 垫资</text>
+  
+  <!-- 销售方对接：6/1-6/15 -->
+  <rect x="920" y="580" width="85" height="25" rx="4" fill="#9b59b6"/>
+  <text x="962" y="597" text-anchor="middle" font-size="11" fill="white">销售方对接</text>
+  <text x="45" y="597" font-size="11" fill="#2c3e50">T0 垫资</text>
+  
+  <!-- 对账功能迁移：6/16-6/30 -->
+  <rect x="1010" y="620" width="85" height="25" rx="4" fill="#9b59b6"/>
+  <text x="1052" y="637" text-anchor="middle" font-size="11" fill="white">对账功能</text>
+  <text x="45" y="637" font-size="11" fill="#2c3e50">T0 垫资</text>
+  
+  <!-- 管理台功能迁移：6/16-6/30 -->
+  <rect x="1010" y="660" width="85" height="25" rx="4" fill="#9b59b6"/>
+  <text x="1052" y="677" text-anchor="middle" font-size="11" fill="white">管理台迁移</text>
+  <text x="45" y="677" font-size="11" fill="#2c3e50">T0 垫资</text>
+  
+  <!-- 关键里程碑标记 -->
+  <circle cx="145" cy="172" r="3" fill="#e74c3c"/>
+  <circle cx="430" cy="212" r="3" fill="#e74c3c"/>
+  <circle cx="540" cy="252" r="3" fill="#e74c3c"/>
+  <circle cx="720" cy="292" r="3" fill="#e74c3c"/>
+  <circle cx="425" cy="392" r="3" fill="#e74c3c"/>
+  <circle cx="540" cy="452" r="3" fill="#e74c3c"/>
+  
+  <!-- 底部说明 -->
+  <text x="600" y="730" text-anchor="middle" font-size="12" fill="#7f8c8d">🔴 红色圆点 = 关键里程碑节点</text>
+  <text x="600" y="750" text-anchor="middle" font-size="12" fill="#7f8c8d">生成时间：2026-03-10</text>
+  
+  <!-- 边框 -->
+  <rect x="0" y="0" width="1200" height="800" fill="none" stroke="#bdc3c7" stroke-width="2"/>
+</svg>

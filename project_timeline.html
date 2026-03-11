@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>项目计划甘特图</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f8f9fa; }
+    .container { max-width: 1200px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    h1 { text-align: center; color: #2c3e50; }
+    .subtitle { text-align: center; color: #7f8c8d; margin-bottom: 30px; }
+    .legend { display: flex; justify-content: center; gap: 30px; margin-bottom: 20px; flex-wrap: wrap; }
+    .legend-item { display: flex; align-items: center; gap: 8px; }
+    .legend-color { width: 20px; height: 20px; border-radius: 4px; }
+    .task-row { display: flex; align-items: center; margin: 15px 0; padding: 10px; background: #f8f9fa; border-radius: 8px; }
+    .task-label { width: 120px; font-weight: bold; color: #2c3e50; }
+    .timeline { flex: 1; position: relative; height: 30px; background: #ecf0f1; border-radius: 4px; overflow: hidden; }
+    .task-bar { position: absolute; height: 30px; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; font-weight: bold; }
+    .months { display: flex; justify-content: space-between; margin-bottom: 10px; color: #7f8c8d; font-size: 12px; }
+    .milestone { color: #e74c3c; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📊 支付业务项目计划甘特图</h1>
+    <p class="subtitle">Project Timeline - Payment Business | 生成时间：2026-03-10</p>
+    
+    <div class="legend">
+      <div class="legend-item"><div class="legend-color" style="background:#3498db"></div>个人支付业务</div>
+      <div class="legend-item"><div class="legend-color" style="background:#2ecc71"></div>T05 垫资业务</div>
+      <div class="legend-item"><div class="legend-color" style="background:#f39c12"></div>浙商行 SDK</div>
+      <div class="legend-item"><div class="legend-color" style="background:#9b59b6"></div>T0 垫资业务</div>
+    </div>
+    
+    <div class="months">
+      <span>2025-01</span><span>2025-02</span><span>2025-03</span><span>2025-04</span><span>2025-05</span><span>2025-06</span>
+    </div>
+    
+    <!-- 个人支付业务 -->
+    <div class="task-row">
+      <div class="task-label">个人支付</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:5%;width:8%;background:#3498db">银行梳理</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">个人支付</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:15%;width:25%;background:#3498db">框架设计+研发 3/14</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">个人支付</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:42%;width:12%;background:#3498db">7 家银行对接 3/31</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">个人支付</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:56%;width:18%;background:#3498db">管理台 + 对账 4/30</div>
+      </div>
+    </div>
+    
+    <!-- T05 垫资 -->
+    <div class="task-row">
+      <div class="task-label">T05 垫资</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:2%;width:10%;background:#2ecc71">10 家银行迁移</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">T05 垫资</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:40%;width:6%;background:#2ecc71">交通银行 3/7</div>
+      </div>
+    </div>
+    
+    <!-- 浙商行 -->
+    <div class="task-row">
+      <div class="task-label">浙商行 SDK</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:42%;width:12%;background:#f39c12">二步转账 3/31</div>
+      </div>
+    </div>
+    
+    <!-- T0 垫资 -->
+    <div class="task-row">
+      <div class="task-label">T0 垫资</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:75%;width:18%;background:#9b59b6">框架建设 5 月底</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">T0 垫资</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:93%;width:10%;background:#9b59b6">垫资行对接</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">T0 垫资</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:93%;width:10%;background:#9b59b6">销售方对接</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">T0 垫资</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:100%;width:10%;background:#9b59b6">对账功能 6 月底</div>
+      </div>
+    </div>
+    <div class="task-row">
+      <div class="task-label">T0 垫资</div>
+      <div class="timeline">
+        <div class="task-bar" style="left:100%;width:10%;background:#9b59b6">管理台迁移 6 月底</div>
+      </div>
+    </div>
+    
+    <p style="text-align:center;margin-top:30px;color:#7f8c8d">🔴 关键里程碑：3/7 交行 | 3/14 框架 | 3/31 银行对接 | 4/30 对账 | 6 月底 T0 完成</p>
+  </div>
+</body>
+</html>
